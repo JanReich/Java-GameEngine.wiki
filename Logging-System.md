@@ -2,4 +2,4 @@
 
 <h3>Aufbau der Logs</h3>
 <p>Die Logs der Engine werden in Form einer Tabelle gespeichert.</p>
-![](https://imgur.com/xkydXXy)
+![](https://ibb.co/RbmGRyQ)
