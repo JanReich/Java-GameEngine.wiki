@@ -3,7 +3,7 @@
 <h2>Ein einfache Server</h2>
 
 
-
+``` Java
 public class SimpleServer extends Server {
 
     public SimpleServer(int port, boolean logging) {
@@ -36,3 +36,4 @@ public class SimpleServer extends Server {
 
     }
 }
+``` 
