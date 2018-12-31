@@ -46,11 +46,11 @@ public class MyClient extends Client {
 ```
 
 <h2>Mögliche Konstruktoren</h2>
-<b>hostname</b> - IP zu der die Verbindung aufgebaut werden soll<br>
+<p><b>hostname</b> - IP zu der die Verbindung aufgebaut werden soll<br>
 <b>port</b> - Port an dem die Verbindung aufgebaut werden soll<br>
 <b>id</b> - Dient zur Identifizierung des Clients<br>
 <b>timeout</b> - Wenn nach dieser Zeit kein Verbindungsaufbau erfolgt, dann wird der Versuch eine Verbindung zum Server herzustellen abgebrochen<br>
-<b>group</b> - Zuweisung zu einer besimmten Gruppe, da Datenpaket auch an Clients mit einer bestimmten Gruppe gesendet werden können.<br>
+<b>group</b> - Zuweisung zu einer besimmten Gruppe, da Datenpaket auch an Clients mit einer bestimmten Gruppe gesendet werden können.<br></p>
 
 ``` Java
 public Client(String hostname, int port) 
@@ -65,9 +65,9 @@ public Client(String hostname, int port, int timeout, String id, String group)
 ``` 
 
 <h2>Möglichkeiten Datenpakete zu senden</h2>
-<b>id</b> - Die Kennung des Datenpakets (Alternativ kann auch ein fertiges Datenpaket übergeben werden) <br>
+<p><b>id</b> - Die Kennung des Datenpakets (Alternativ kann auch ein fertiges Datenpaket übergeben werden) <br>
 <b>content</b> - Der Inhalt des Datenpaketes (Alternativ kann auch ein fertiges Datenpaket übergeben werden) <br>
-<b>timeout</b> - Wenn das Datenpaket nach dieser Zeit noch nicht an den Server übertragen wurde, wird die Übertragung abgebrochen <br>
+<b>timeout</b> - Wenn das Datenpaket nach dieser Zeit noch nicht an den Server übertragen wurde, wird die Übertragung abgebrochen<br></p>
 
 ``` Java
 public Datapackage sendMessage(String id, Object... content)
