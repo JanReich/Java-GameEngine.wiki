@@ -14,13 +14,13 @@ public class SimpleServer extends Server {
     public void registerDatapackageIDs() {
         
         //In dieser Methode müssen die verschiedenen befehle, die der Server empfangen kann registriert werden!
-            registerMethod("kickClient", new Executable() {
+            registerMethod("exampleMessage", new Executable() {
             
                 @Override
                 public void run(Datapackage pack, Socket socket) {
             
                     //Die Run-Methode wird jedes Mal ausgeführt, wenn der Server ein Datenpaket mit der Kennung 
-                    //"kickClient" erhält. 
+                    //"exampleMessage" erhält. 
             }
         });
     }
@@ -54,7 +54,19 @@ public class SimpleServer extends Server {
 ``` 
 
 <h2>Mögliche Konstruktoren</h2>
+<b>port</b> - Der Port auf dem der Serve erstellt werden soll<br>
+<b>logging</b> - Ob die Einzelheiten des Servers in den Logs gespeichert werden sollen<br>
+<b>autoRegister</b> - Dieser Parameter bestimmt, ob jeder Client der sich mit dem Server verbindet automatisch gespeichert werden soll.<br>
+<b>keepConnectionAlive</b> - Dieser Parameter bestimmt, ob in einem bestimmten Intervall ein Ping-Signal gesendet werden soll. Das Intervall kann mit <code>setPingInterval(int seconds)</code> geändert werden.<br>
+<b>minPlayer</b> - Wenn die Min Player erreicht sind wird ein Datenpaket mit der Kennung "MinPlayerReached" und der Anzahl der Spieler gesendet<br>
+<b>maxPlayer</b> - Wenn ein Player limit angegeben wird und dieses erreeicht wird, wird die Verbindung von einem Client der sich verbinden möchte wieder getrennt
 
+``` Java
+public Server(int port, boolean logging)
 
+public Server(int port, boolean autoRegister, boolean keepConnectionAlive, boolean logging)
+
+public Server(int port, boolean autoRegister, boolean keepConnectionAlive, boolean logging, int minPlayer, int maxPlayer)
+``` 
 <h2>Methoden zum senden eines Datenpakets</h2>
 
