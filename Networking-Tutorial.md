@@ -1,8 +1,6 @@
 <h2>Einen Server aufsetzen</h2>
 <p>Im Package Networking befinden sich 4 Klassen um einen Server aufzusetzen benötigt man die abstrakte Server-Klasse. Der Server ist in der Lage an alle Client, an eine bestimmte Gruppe von Clients oder auch an nur einen spezifischen Client ein Datenpaket zu senden. Wie dieses Datenpaket genau aufgebaut ist wird in diesem Tutorial im späteren auch noch erläutert.</p>
 <h2>Ein einfache Server</h2>
-
-
 ``` Java
 public class SimpleServer extends Server {
 
@@ -49,7 +47,9 @@ public class SimpleServer extends Server {
     public void onMessageReceived(Datapackage msg, Socket socket) {
 
         //Diese Methode wird aufgerufen, wenn der Server ein Datenpaket Empfängt. (Die Kennungen die man registriert  
-       //hat, werden aber trotzdem ausgeführt. Diese Methode ist nur optinal!
+        //hat, werden aber trotzdem ausgeführt. Diese Methode ist nur optinal!
     }
 }
 ``` 
+
+<h2></h2>
