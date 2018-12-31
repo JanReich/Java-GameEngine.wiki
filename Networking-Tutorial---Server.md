@@ -69,4 +69,22 @@ public Server(int port, boolean autoRegister, boolean keepConnectionAlive, boole
 public Server(int port, boolean autoRegister, boolean keepConnectionAlive, boolean logging, int minPlayer, int maxPlayer)
 ``` 
 <h2>Methoden zum senden eines Datenpakets</h2>
+<p>Die Aufgabe der verschiedenen <code>sendMessage</code> Methoden sind für das Senden von Nachrichten an verschiedene Clients da. Zum einen muss der Client in einer Form angegeben werden und zum anderen der Inhalt, der an den/die Client/s gesendet werden soll.<p>
+<p>Die <code>sendReply</code> Methode sendet eine Antwort an den Client, von dem das letzte Datenpaket gesendet worden ist.</p>
+<p>Die <code>broadcastMessage</code> Methoden sendet entweder an alle Clients oder an eine bestimmte Gruppe von Clients ein Datenpaket, dass dann von diesen ausgewertet werden kann.</p>
 
+``` Java
+public synchronized void sendReply(Socket toSocket, Object... datapackageContent) 
+
+public synchronized void sendMessage(String remoteClientId, Datapackage message) 
+
+public synchronized void sendMessage(RemoteClient remoteClient, Datapackage message)
+
+public synchronized void sendMessage(String remoteClientId, String datapackageId, Object... datapackageContent)  
+
+public synchronized void sendMessage(RemoteClient remoteClient, String datapackageId, Object... datapackageContent) 
+
+public synchronized int broadcastMessage(Datapackage message);
+
+public synchronized int broadcastMessageToGroup(String group, Datapackage message)
+```
