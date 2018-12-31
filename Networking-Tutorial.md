@@ -53,4 +53,8 @@ public class SimpleServer extends Server {
 }
 ``` 
 
-<h2></h2>
+<h2>Mögliche Konstruktoren</h2>
+
+
+<h2>Methoden zum senden eines Datenpakets</h2>
+
